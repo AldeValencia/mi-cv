@@ -3,18 +3,109 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Mi página - HOLA MUNDO</title>
+  <title>Mi Portafolio</title>
+  <!-- TailwindCSS vía CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <h1>HOLA MUNDO</h1>
-  <button id="btnSaludo">Saludo</button>
+<body class="bg-gray-100 text-gray-800">
 
-  <script>
-    function saludar() {
-      alert("k tranzaaa");
-    }
+  <!-- 🔹 Header / Navbar -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <nav class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">Mi Portafolio</h1>
+      <ul class="flex gap-6 text-lg">
+        <li><a href="#about" class="hover:text-blue-600">Sobre mí</a></li>
+        <li><a href="#experience" class="hover:text-blue-600">Experiencia</a></li>
+        <li><a href="#skills" class="hover:text-blue-600">Tecnologías</a></li>
+        <li><a href="#projects" class="hover:text-blue-600">Proyectos</a></li>
+        <li><a href="#contact" class="hover:text-blue-600">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    document.getElementById('btnSaludo').addEventListener('click', saludar);
-  </script>
+  <!-- 🔹 Hero Section -->
+  <section class="flex flex-col items-center justify-center text-center min-h-screen bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+    <h2 class="text-5xl font-bold mb-4">¡Hola! Soy Alde</h2>
+    <p class="text-xl mb-6">Desarrollador con experiencia en proyectos gubernamentales, automatización y APIs.</p>
+    <a href="#contact" class="px-6 py-3 bg-white text-blue-700 font-semibold rounded-lg shadow hover:bg-gray-200 transition">Contáctame</a>
+  </section>
+
+  <!-- 🔹 Sobre mí -->
+  <section id="about" class="container mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold mb-6">Sobre mí</h2>
+    <p class="text-lg leading-relaxed">
+      Soy un desarrollador con experiencia en <strong>Google Apps Script</strong>, generación de credenciales, y 
+      proyectos de análisis de documentos usando la <strong>API de Gemini</strong>. 
+      Me gusta crear soluciones prácticas que automatizan procesos y mejoran la productividad.
+    </p>
+  </section>
+
+  <!-- 🔹 Experiencia -->
+  <section id="experience" class="bg-white py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-6">Experiencia</h2>
+      <ul class="space-y-6">
+        <li class="border-l-4 border-blue-600 pl-4">
+          <h3 class="text-xl font-semibold">Secretaría de la Ciudad de México (SEPI)</h3>
+          <p class="text-gray-600">Automatización de registros masivos con Google Apps Script.</p>
+        </li>
+        <li class="border-l-4 border-blue-600 pl-4">
+          <h3 class="text-xl font-semibold">Eventos y credenciales</h3>
+          <p class="text-gray-600">Generación de credenciales personalizadas con QR y PDFs.</p>
+        </li>
+        <li class="border-l-4 border-blue-600 pl-4">
+          <h3 class="text-xl font-semibold">API de Gemini</h3>
+          <p class="text-gray-600">Extracción de datos de documentos escaneados con IA.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 🔹 Tecnologías -->
+  <section id="skills" class="container mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold mb-6">Tecnologías</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 text-center">
+      <div class="p-4 bg-white shadow rounded-lg hover:shadow-lg transition">HTML</div>
+      <div class="p-4 bg-white shadow rounded-lg hover:shadow-lg transition">CSS</div>
+      <div class="p-4 bg-white shadow rounded-lg hover:shadow-lg transition">JavaScript</div>
+      <div class="p-4 bg-white shadow rounded-lg hover:shadow-lg transition">Google Apps Script</div>
+      <div class="p-4 bg-white shadow rounded-lg hover:shadow-lg transition">TailwindCSS</div>
+      <div class="p-4 bg-white shadow rounded-lg hover:shadow-lg transition">Gemini API</div>
+    </div>
+  </section>
+
+  <!-- 🔹 Proyectos -->
+  <section id="projects" class="bg-white py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-6">Proyectos</h2>
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <div class="bg-gray-50 p-4 rounded-lg shadow hover:shadow-lg transition">
+          <h3 class="text-xl font-semibold mb-2">Automatización SEPI</h3>
+          <p class="text-gray-600">Script en Google Apps Script para registros masivos.</p>
+        </div>
+        <div class="bg-gray-50 p-4 rounded-lg shadow hover:shadow-lg transition">
+          <h3 class="text-xl font-semibold mb-2">Credenciales con QR</h3>
+          <p class="text-gray-600">Sistema de generación de PDFs con códigos QR.</p>
+        </div>
+        <div class="bg-gray-50 p-4 rounded-lg shadow hover:shadow-lg transition">
+          <h3 class="text-xl font-semibold mb-2">Extracción con IA</h3>
+          <p class="text-gray-600">Uso de Gemini API para leer documentos escaneados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔹 Contacto -->
+  <section id="contact" class="container mx-auto px-4 py-16 text-center">
+    <h2 class="text-3xl font-bold mb-6">Contacto</h2>
+    <p class="mb-4">¿Quieres trabajar conmigo? Escríbeme:</p>
+    <a href="mailto:tuemail@ejemplo.com" class="px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg shadow hover:bg-blue-700 transition">Enviar correo</a>
+  </section>
+
+  <!-- 🔹 Footer -->
+  <footer class="bg-gray-900 text-white text-center p-6">
+    <p>&copy; 2025 Alde. Todos los derechos reservados.</p>
+  </footer>
+
 </body>
 </html>
